@@ -1,0 +1,14 @@
+config {
+  type: "table",
+  schema: "ecommerce_silver"
+}
+
+SELECT
+    order_id,
+    product_id,
+    quantity,
+    unit_price,
+
+    quantity * unit_price AS total_amount
+
+FROM ${ref("bronze_order_items")}
