@@ -1,6 +1,6 @@
 defaultProject: innate-beacon-500212-q8
 
-defaultLocation: US
+defaultLocation: us-central1
 
 defaultDataset: ecommerce_bronze
 
