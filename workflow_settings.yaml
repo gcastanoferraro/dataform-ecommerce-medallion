@@ -4,4 +4,4 @@ defaultLocation: US
 
 defaultDataset: ecommerce_bronze
 
-assertionSchema: ecommerce_assertions
+defaultAssertionDataset: ecommerce_assertions

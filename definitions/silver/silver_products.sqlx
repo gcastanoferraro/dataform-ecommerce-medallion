@@ -1,0 +1,11 @@
+config {
+  type: "table",
+  schema: "ecommerce_silver"
+}
+
+SELECT
+  product_id,
+  product_name,
+  UPPER(category) AS category,
+  CAST(price AS NUMERIC) AS price
+FROM ${ref("bronze_products")}
