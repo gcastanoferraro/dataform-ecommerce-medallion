@@ -1,0 +1,7 @@
+defaultProject: innate-beacon-500212-q8
+
+defaultLocation: US
+
+defaultDataset: ecommerce_bronze
+
+assertionSchema: ecommerce_assertions

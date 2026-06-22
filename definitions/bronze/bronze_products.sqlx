@@ -1,0 +1,7 @@
+config {
+  type: "table",
+  schema: "ecommerce_bronze"
+}
+
+SELECT *
+FROM `innate-beacon-500212-q8.ecommerce_raw.products`
