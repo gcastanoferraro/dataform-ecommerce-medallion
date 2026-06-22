@@ -4,4 +4,4 @@ config {
 }
 
 SELECT *
-FROM `innate-beacon-500212-q8.ecommerce_raw.order_items`
+FROM `innate-beacon-500212-q8.ecommerce.order_items`
